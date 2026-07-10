@@ -24,7 +24,7 @@ git clone https://github.com/SalyC/redis-clone.git
 cd redis-clone
 go mod tidy
 go run main/main.go     
-
+```
 Сервер запустится на порту 6379.
 
 ## Тестирование
